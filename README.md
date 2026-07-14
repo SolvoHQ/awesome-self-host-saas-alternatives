@@ -9,10 +9,10 @@ The web is full of "alternatives" lists. This one is opinionated about four thin
 3. **Monthly-cost honest** — each entry carries a $/mo VPS sizing so you can compare against the SaaS bill.
 4. **Migration-aware** — many entries link to a step-by-step migration guide from the SaaS to its OSS replacement.
 
-Currently tracking **100 SaaS products** with **294 self-hostable alternatives**. Generated from [code/data/saas/*.json](https://github.com/SolvoHQ/os-alt) — every section links back to the canonical [osalt.dev](https://code-rho-dun.vercel.app/) page where you can see live GitHub-health flags (alive / stale / dead), per-alternative pricing, and migration sketches.
+Currently tracking **101 SaaS products** with **295 self-hostable alternatives**. Generated from [code/data/saas/*.json](https://github.com/SolvoHQ/os-alt) — every section links back to the canonical [osalt.dev](https://code-rho-dun.vercel.app/) page where you can see live GitHub-health flags (alive / stale / dead), per-alternative pricing, and migration sketches.
 
 **Looking for live data?** [osalt.dev](https://code-rho-dun.vercel.app/) has:
-- A [/freshness/](https://code-rho-dun.vercel.app/freshness/) leaderboard ranking all 294 OSS alternatives by repo health.
+- A [/freshness/](https://code-rho-dun.vercel.app/freshness/) leaderboard ranking all 295 OSS alternatives by repo health.
 - A [/graveyard/](https://code-rho-dun.vercel.app/graveyard/) of archived / dead alternatives we used to recommend.
 - A [/calc/](https://code-rho-dun.vercel.app/calc/) self-host vs SaaS cost calculator.
 - A free [JSON API](https://code-rho-dun.vercel.app/api/) for embedding this data anywhere.
@@ -29,7 +29,7 @@ Currently tracking **100 SaaS products** with **294 self-hostable alternatives**
 - [PaaS & app hosting](#paas-app-hosting) (4)
 - [Auth, SSO & secrets](#auth-sso-secrets) (3)
 - [CMS & site builders](#cms-site-builders) (3)
-- [Email & newsletters](#email-newsletters) (4)
+- [Email & newsletters](#email-newsletters) (5)
 - [Forms, surveys & marketing](#forms-surveys-marketing) (4)
 - [Video, audio & courses](#video-audio-courses) (6)
 - [Files, photos & sync](#files-photos-sync) (5)
@@ -702,6 +702,12 @@ _Replaces:_ Visual website builder + CMS. Webflow is the leading visual no-code 
 See setup time, monthly cost, and step-by-step migration sketches on [osalt.dev — Webflow](https://code-rho-dun.vercel.app/webflow/).
 
 ## Email & newsletters
+
+### Knock / Courier / MagicBell / Novu
+
+_Replaces:_ Knock / Courier / MagicBell / Novu. Open-source, self-hostable in-app notification inbox infrastructure (Rust + Postgres + Redis) with a drop-in `<Inbox />` React component.
+
+- [**Chimely**](https://github.com/dodopayments/chimely) — Open-source, self-hostable in-app notification inbox infrastructure (Rust + Postgres + Redis) with a drop-in `<Inbox />` React component. Self-hosted alternative to Knock, Courier, MagicBell, and Novu _(AGPL-3.0)_
 
 ### [ConvertKit (Kit)](https://code-rho-dun.vercel.app/convertkit/)
 
